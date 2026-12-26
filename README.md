@@ -28,7 +28,12 @@ python passguard.py
 ```
 
 ## Ethical Note
-This project is intended for educational use and runs locally. Only test systems and data that you own or have explicit permission to assess. Do not use it to access, test, or attack accounts without authorization.
+
+This project is designed for educational purposes and runs locally on your own machine.
+
+Scanning or attacking systems that you do not own or do not have explicit written permission to test is illegal. Only test systems and data that you own or have proper authorization to assess.
+
+PassGuard is intended for learning password security concepts and should not be used for unauthorized activities.
 
 ## Limitations
 PassGuard uses basic rule-based checks. Its rating is an educational estimate, not a guarantee that a password is secure. It does not yet check whether a password has appeared in known data breaches.
